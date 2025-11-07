@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8dbfeb9b616787e8b766c5c797c7083b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_8dbfeb9b616787e8b766c5c797c7083b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8dbfeb9b616787e8b766c5c797c7083b = L.map(
+                "map_8dbfeb9b616787e8b766c5c797c7083b",
+                {
+                    center: [43.493827169726856, 6.571681510014012],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_27e9492e6069017a50b716bd947c8dde = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_27e9492e6069017a50b716bd947c8dde.addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var marker_af5f0a389e6f735b77bb367d616e6a40 = L.marker(
+                [43.576314898664, 7.1216803847827],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_fe8fba821684bf023626e85bbde0e97f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_58e18f9628110036fbd3bfca0bb9dc42 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_542b982b437bcebb700f089f4da98639 = $(`<div id="html_542b982b437bcebb700f089f4da98639" style="width: 100.0%; height: 100.0%;">     <b>ROUSTAN</b><br>     Commune: ANTIBES<br>     Type: COLLEGE     </div>`)[0];
+                popup_58e18f9628110036fbd3bfca0bb9dc42.setContent(html_542b982b437bcebb700f089f4da98639);
+            
+        
+
+        marker_af5f0a389e6f735b77bb367d616e6a40.bindPopup(popup_58e18f9628110036fbd3bfca0bb9dc42)
+        ;
+
+        
+    
+    
+                marker_af5f0a389e6f735b77bb367d616e6a40.setIcon(icon_fe8fba821684bf023626e85bbde0e97f);
+            
+    
+            var marker_31ecb15054a37df5d4658fc9aa29145f = L.marker(
+                [43.704013032371, 7.2713763870841],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_02a8d46f421cdebbd7b14ef71c1ebfb1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8e0a989621ad63072d0c0a24174513b3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_abca72e991db08a00e6856c0fcbcd01e = $(`<div id="html_abca72e991db08a00e6856c0fcbcd01e" style="width: 100.0%; height: 100.0%;">     <b>ALBERT CALMETTE</b><br>     Commune: NICE<br>     Type: LYCEE GENERAL ET TECHNOLOGIQUE     </div>`)[0];
+                popup_8e0a989621ad63072d0c0a24174513b3.setContent(html_abca72e991db08a00e6856c0fcbcd01e);
+            
+        
+
+        marker_31ecb15054a37df5d4658fc9aa29145f.bindPopup(popup_8e0a989621ad63072d0c0a24174513b3)
+        ;
+
+        
+    
+    
+                marker_31ecb15054a37df5d4658fc9aa29145f.setIcon(icon_02a8d46f421cdebbd7b14ef71c1ebfb1);
+            
+    
+            var marker_8314a28e05ca5ddcbb960bfb931e427f = L.marker(
+                [43.576314898664, 7.1216803847827],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_792e4ec51b416fee38120297562d2d41 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a1a8219ef1661e5b3b797088e1faeee2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_52b8f068cc026f2192ba8bed67ccf008 = $(`<div id="html_52b8f068cc026f2192ba8bed67ccf008" style="width: 100.0%; height: 100.0%;">     <b>ROUSTAN</b><br>     Commune: ANTIBES<br>     Type: COLLEGE     </div>`)[0];
+                popup_a1a8219ef1661e5b3b797088e1faeee2.setContent(html_52b8f068cc026f2192ba8bed67ccf008);
+            
+        
+
+        marker_8314a28e05ca5ddcbb960bfb931e427f.bindPopup(popup_a1a8219ef1661e5b3b797088e1faeee2)
+        ;
+
+        
+    
+    
+                marker_8314a28e05ca5ddcbb960bfb931e427f.setIcon(icon_792e4ec51b416fee38120297562d2d41);
+            
+    
+            var marker_7b555e051a4e62b2b38b2730bec8414d = L.marker(
+                [43.235301926566, 6.0766678387861],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_cb16fb1564295d434b25020a856c0de3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_54099606eeb9de3b3f1042d00077eea5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2a2fe63f1e6bfcd1d65dce57b880e0da = $(`<div id="html_2a2fe63f1e6bfcd1d65dce57b880e0da" style="width: 100.0%; height: 100.0%;">     <b>CLG LA FERRAGE</b><br>     Commune: CUERS<br>     Type: SEGPA     </div>`)[0];
+                popup_54099606eeb9de3b3f1042d00077eea5.setContent(html_2a2fe63f1e6bfcd1d65dce57b880e0da);
+            
+        
+
+        marker_7b555e051a4e62b2b38b2730bec8414d.bindPopup(popup_54099606eeb9de3b3f1042d00077eea5)
+        ;
+
+        
+    
+    
+                marker_7b555e051a4e62b2b38b2730bec8414d.setIcon(icon_cb16fb1564295d434b25020a856c0de3);
+            
+    
+            var marker_17a13a8b496f2825c84d880dcfac5189 = L.marker(
+                [43.661847692727, 7.158770184092],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_8f4a64d2916e0b7138d6af7e9dae0c59 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_74f0ab2ed671280ca9faa52026aa13ac = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0efae0de19a8cd2dae6f976e84b1bf06 = $(`<div id="html_0efae0de19a8cd2dae6f976e84b1bf06" style="width: 100.0%; height: 100.0%;">     <b>LES BREGUIERES</b><br>     Commune: CAGNES-SUR-MER<br>     Type: COLLEGE     </div>`)[0];
+                popup_74f0ab2ed671280ca9faa52026aa13ac.setContent(html_0efae0de19a8cd2dae6f976e84b1bf06);
+            
+        
+
+        marker_17a13a8b496f2825c84d880dcfac5189.bindPopup(popup_74f0ab2ed671280ca9faa52026aa13ac)
+        ;
+
+        
+    
+    
+                marker_17a13a8b496f2825c84d880dcfac5189.setIcon(icon_8f4a64d2916e0b7138d6af7e9dae0c59);
+            
+    
+            var marker_b97a30a7fc1e649506e773f519fad57a = L.marker(
+                [43.451731604165, 5.8517066408985],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_7b0faf78aaf14fa160f764a916dedb4d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_52c1b3b922ae6e5010efe79de931a009 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_44c3ace0182dee365b22437b253b6826 = $(`<div id="html_44c3ace0182dee365b22437b253b6826" style="width: 100.0%; height: 100.0%;">     <b>LEI GARRUS</b><br>     Commune: SAINT-MAXIMIN-LA-SAINTE-BAUME<br>     Type: COLLEGE     </div>`)[0];
+                popup_52c1b3b922ae6e5010efe79de931a009.setContent(html_44c3ace0182dee365b22437b253b6826);
+            
+        
+
+        marker_b97a30a7fc1e649506e773f519fad57a.bindPopup(popup_52c1b3b922ae6e5010efe79de931a009)
+        ;
+
+        
+    
+    
+                marker_b97a30a7fc1e649506e773f519fad57a.setIcon(icon_7b0faf78aaf14fa160f764a916dedb4d);
+            
+    
+            var marker_eb981058ffd62e8329e22b3fcc7f21c7 = L.marker(
+                [43.075116396267, 5.9277831243203],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_a27621e8e4731729f736d0313f6c2162 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d809a3b29e5d45e82b77b19ca8b3b306 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5dcf855ef5f518f3dd20163ea8ffd541 = $(`<div id="html_5dcf855ef5f518f3dd20163ea8ffd541" style="width: 100.0%; height: 100.0%;">     <b>LOUIS CLEMENT</b><br>     Commune: SAINT-MANDRIER-SUR-MER<br>     Type: COLLEGE     </div>`)[0];
+                popup_d809a3b29e5d45e82b77b19ca8b3b306.setContent(html_5dcf855ef5f518f3dd20163ea8ffd541);
+            
+        
+
+        marker_eb981058ffd62e8329e22b3fcc7f21c7.bindPopup(popup_d809a3b29e5d45e82b77b19ca8b3b306)
+        ;
+
+        
+    
+    
+                marker_eb981058ffd62e8329e22b3fcc7f21c7.setIcon(icon_a27621e8e4731729f736d0313f6c2162);
+            
+    
+            var marker_48933a1cc1a7a216da15bfd78da0d064 = L.marker(
+                [43.1774967552, 5.773094725108],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_e4e0291732991a3b654cd246ecaf0a30 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_515aa5a1f7d7416d7edbabedc428e890 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_73bc8db80c83c6efd6cb0786c173e397 = $(`<div id="html_73bc8db80c83c6efd6cb0786c173e397" style="width: 100.0%; height: 100.0%;">     <b>LE VIGNERET</b><br>     Commune: LE CASTELLET<br>     Type: COLLEGE     </div>`)[0];
+                popup_515aa5a1f7d7416d7edbabedc428e890.setContent(html_73bc8db80c83c6efd6cb0786c173e397);
+            
+        
+
+        marker_48933a1cc1a7a216da15bfd78da0d064.bindPopup(popup_515aa5a1f7d7416d7edbabedc428e890)
+        ;
+
+        
+    
+    
+                marker_48933a1cc1a7a216da15bfd78da0d064.setIcon(icon_e4e0291732991a3b654cd246ecaf0a30);
+            
+    
+            var marker_ba5d53648fbe02d5cccae503dc0d5a93 = L.marker(
+                [43.704013032371, 7.2713763870841],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_5bb93b4e7a64d4ed0a25f0a9bba20934 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b9b111bfdf19e9352dee906ba9de0934 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_01ad4d1a8d00b863ed1bdb4a8b5a63dd = $(`<div id="html_01ad4d1a8d00b863ed1bdb4a8b5a63dd" style="width: 100.0%; height: 100.0%;">     <b>ALBERT CALMETTE</b><br>     Commune: NICE<br>     Type: LYCEE GENERAL ET TECHNOLOGIQUE     </div>`)[0];
+                popup_b9b111bfdf19e9352dee906ba9de0934.setContent(html_01ad4d1a8d00b863ed1bdb4a8b5a63dd);
+            
+        
+
+        marker_ba5d53648fbe02d5cccae503dc0d5a93.bindPopup(popup_b9b111bfdf19e9352dee906ba9de0934)
+        ;
+
+        
+    
+    
+                marker_ba5d53648fbe02d5cccae503dc0d5a93.setIcon(icon_5bb93b4e7a64d4ed0a25f0a9bba20934);
+            
+    
+            var marker_d49b075252c9212f40ec1abede387346 = L.marker(
+                [43.772594670589, 7.493949623426],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_dfdc18452e61a31af4a4e0f58c19af21 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8fc7d2f0b47db705e9934ac39a35ad8f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b9ebd214b5995df7d936268d7caa8282 = $(`<div id="html_b9ebd214b5995df7d936268d7caa8282" style="width: 100.0%; height: 100.0%;">     <b>GUILLAUME VENTO</b><br>     Commune: MENTON<br>     Type: COLLEGE     </div>`)[0];
+                popup_8fc7d2f0b47db705e9934ac39a35ad8f.setContent(html_b9ebd214b5995df7d936268d7caa8282);
+            
+        
+
+        marker_d49b075252c9212f40ec1abede387346.bindPopup(popup_8fc7d2f0b47db705e9934ac39a35ad8f)
+        ;
+
+        
+    
+    
+                marker_d49b075252c9212f40ec1abede387346.setIcon(icon_dfdc18452e61a31af4a4e0f58c19af21);
+            
+    
+            var marker_bb304924c4275e5d3a46990c665b7da3 = L.marker(
+                [44.012180603381, 7.3092602660531],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_d0a4582a6fb38957cf9ef8525b76bd80 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_efef36e5c54a7d6b37e6fb964da4ed1b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_73da5342d38875e5baedc0f85e4be1d4 = $(`<div id="html_73da5342d38875e5baedc0f85e4be1d4" style="width: 100.0%; height: 100.0%;">     <b>LA VESUBIE-JEAN SALINES</b><br>     Commune: ROQUEBILLIERE<br>     Type: COLLEGE     </div>`)[0];
+                popup_efef36e5c54a7d6b37e6fb964da4ed1b.setContent(html_73da5342d38875e5baedc0f85e4be1d4);
+            
+        
+
+        marker_bb304924c4275e5d3a46990c665b7da3.bindPopup(popup_efef36e5c54a7d6b37e6fb964da4ed1b)
+        ;
+
+        
+    
+    
+                marker_bb304924c4275e5d3a46990c665b7da3.setIcon(icon_d0a4582a6fb38957cf9ef8525b76bd80);
+            
+    
+            var marker_24df111d3ad7240e601f8bfe2b6d6b84 = L.marker(
+                [43.1774967552, 5.773094725108],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_61e38cdccc64ff5e25a5cc4c4721e504 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ba2c02233a7af247dd1cdcef485b98c4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_60cd77c0dfeced47a971615949620ed7 = $(`<div id="html_60cd77c0dfeced47a971615949620ed7" style="width: 100.0%; height: 100.0%;">     <b>LE VIGNERET</b><br>     Commune: LE CASTELLET<br>     Type: COLLEGE     </div>`)[0];
+                popup_ba2c02233a7af247dd1cdcef485b98c4.setContent(html_60cd77c0dfeced47a971615949620ed7);
+            
+        
+
+        marker_24df111d3ad7240e601f8bfe2b6d6b84.bindPopup(popup_ba2c02233a7af247dd1cdcef485b98c4)
+        ;
+
+        
+    
+    
+                marker_24df111d3ad7240e601f8bfe2b6d6b84.setIcon(icon_61e38cdccc64ff5e25a5cc4c4721e504);
+            
+    
+            var marker_9afb5964e0b1d31a85a9101f83dbff31 = L.marker(
+                [43.235301926566, 6.0766678387861],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_fee60f8af4e0f50b292895e41f06f3e3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0db413ed8006d3198cac52b92774a1de = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9e3bdf732a59c14718f667751b15a5c6 = $(`<div id="html_9e3bdf732a59c14718f667751b15a5c6" style="width: 100.0%; height: 100.0%;">     <b>LA FERRAGE</b><br>     Commune: CUERS<br>     Type: COLLEGE     </div>`)[0];
+                popup_0db413ed8006d3198cac52b92774a1de.setContent(html_9e3bdf732a59c14718f667751b15a5c6);
+            
+        
+
+        marker_9afb5964e0b1d31a85a9101f83dbff31.bindPopup(popup_0db413ed8006d3198cac52b92774a1de)
+        ;
+
+        
+    
+    
+                marker_9afb5964e0b1d31a85a9101f83dbff31.setIcon(icon_fee60f8af4e0f50b292895e41f06f3e3);
+            
+    
+            var marker_8aa026920d14bea5019e9ec6cd9dcb78 = L.marker(
+                [43.70619029866, 7.252289749619],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_e13ab63be7be93aace1bf3020e826f9f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ca1c8be146b5d0155a9762a8e2150000 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3889184e591b6f224f9f97a80d23fae3 = $(`<div id="html_3889184e591b6f224f9f97a80d23fae3" style="width: 100.0%; height: 100.0%;">     <b>PARC IMPERIAL</b><br>     Commune: NICE<br>     Type: COLLEGE     </div>`)[0];
+                popup_ca1c8be146b5d0155a9762a8e2150000.setContent(html_3889184e591b6f224f9f97a80d23fae3);
+            
+        
+
+        marker_8aa026920d14bea5019e9ec6cd9dcb78.bindPopup(popup_ca1c8be146b5d0155a9762a8e2150000)
+        ;
+
+        
+    
+    
+                marker_8aa026920d14bea5019e9ec6cd9dcb78.setIcon(icon_e13ab63be7be93aace1bf3020e826f9f);
+            
+    
+            var marker_83b5ea11092bbd7c4b04c65e70c1533c = L.marker(
+                [43.706299341071, 7.2516904187219],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_f427f51895eb1a12f53f51d55d0795ad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_02efa02f4b03f0d952bceba1c69b20bb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9e98208af674ed822ed155085d7d8664 = $(`<div id="html_9e98208af674ed822ed155085d7d8664" style="width: 100.0%; height: 100.0%;">     <b>PARC IMPERIAL</b><br>     Commune: NICE<br>     Type: LYCEE GENERAL ET TECHNOLOGIQUE     </div>`)[0];
+                popup_02efa02f4b03f0d952bceba1c69b20bb.setContent(html_9e98208af674ed822ed155085d7d8664);
+            
+        
+
+        marker_83b5ea11092bbd7c4b04c65e70c1533c.bindPopup(popup_02efa02f4b03f0d952bceba1c69b20bb)
+        ;
+
+        
+    
+    
+                marker_83b5ea11092bbd7c4b04c65e70c1533c.setIcon(icon_f427f51895eb1a12f53f51d55d0795ad);
+            
+    
+            var marker_b2845e001f463ee240a017bb05a48cc4 = L.marker(
+                [43.075116396267, 5.9277831243203],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_f89a06ccebd6069f834a93eef09391ea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ac1014b23d59fcc29569b3b139490b8b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a04608f17a5367a7948952e88e3af966 = $(`<div id="html_a04608f17a5367a7948952e88e3af966" style="width: 100.0%; height: 100.0%;">     <b>LOUIS CLEMENT</b><br>     Commune: SAINT-MANDRIER-SUR-MER<br>     Type: COLLEGE     </div>`)[0];
+                popup_ac1014b23d59fcc29569b3b139490b8b.setContent(html_a04608f17a5367a7948952e88e3af966);
+            
+        
+
+        marker_b2845e001f463ee240a017bb05a48cc4.bindPopup(popup_ac1014b23d59fcc29569b3b139490b8b)
+        ;
+
+        
+    
+    
+                marker_b2845e001f463ee240a017bb05a48cc4.setIcon(icon_f89a06ccebd6069f834a93eef09391ea);
+            
+    
+            var marker_0055563482064c000429ae8e8b5130ff = L.marker(
+                [43.772594670589, 7.493949623426],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_db687ad91c24a832d78cd4de402a030e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b5924a01ec7e123c3ee33e0dfd8e1be1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e376947c9f08958fe7eb88e1b1221a2a = $(`<div id="html_e376947c9f08958fe7eb88e1b1221a2a" style="width: 100.0%; height: 100.0%;">     <b>GUILLAUME VENTO</b><br>     Commune: MENTON<br>     Type: COLLEGE     </div>`)[0];
+                popup_b5924a01ec7e123c3ee33e0dfd8e1be1.setContent(html_e376947c9f08958fe7eb88e1b1221a2a);
+            
+        
+
+        marker_0055563482064c000429ae8e8b5130ff.bindPopup(popup_b5924a01ec7e123c3ee33e0dfd8e1be1)
+        ;
+
+        
+    
+    
+                marker_0055563482064c000429ae8e8b5130ff.setIcon(icon_db687ad91c24a832d78cd4de402a030e);
+            
+    
+            var marker_6d4e2ceb026da75a01fd12b88dc48fc6 = L.marker(
+                [43.940531590903, 7.5149801998161],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_85c50ddce96ba8b4b1f57a05122106d5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4d920adf3e8b47ca7db9c7103368410d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f91a4f931d4b2c6e280c913a1ceb81ae = $(`<div id="html_f91a4f931d4b2c6e280c913a1ceb81ae" style="width: 100.0%; height: 100.0%;">     <b>L'EAU VIVE</b><br>     Commune: BREIL-SUR-ROYA<br>     Type: COLLEGE     </div>`)[0];
+                popup_4d920adf3e8b47ca7db9c7103368410d.setContent(html_f91a4f931d4b2c6e280c913a1ceb81ae);
+            
+        
+
+        marker_6d4e2ceb026da75a01fd12b88dc48fc6.bindPopup(popup_4d920adf3e8b47ca7db9c7103368410d)
+        ;
+
+        
+    
+    
+                marker_6d4e2ceb026da75a01fd12b88dc48fc6.setIcon(icon_85c50ddce96ba8b4b1f57a05122106d5);
+            
+    
+            var marker_c8a1d99392b1b2bd3a1fea29d89810d7 = L.marker(
+                [43.075116396267, 5.9277831243203],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_6d8dadfdff0c5e213a1b8582145f0dd7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_16d523251fe5f6c67ecd3d37e492f64b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c5f72b98ccd8307cc122c1a57598692b = $(`<div id="html_c5f72b98ccd8307cc122c1a57598692b" style="width: 100.0%; height: 100.0%;">     <b>LOUIS CLEMENT</b><br>     Commune: SAINT-MANDRIER-SUR-MER<br>     Type: COLLEGE     </div>`)[0];
+                popup_16d523251fe5f6c67ecd3d37e492f64b.setContent(html_c5f72b98ccd8307cc122c1a57598692b);
+            
+        
+
+        marker_c8a1d99392b1b2bd3a1fea29d89810d7.bindPopup(popup_16d523251fe5f6c67ecd3d37e492f64b)
+        ;
+
+        
+    
+    
+                marker_c8a1d99392b1b2bd3a1fea29d89810d7.setIcon(icon_6d8dadfdff0c5e213a1b8582145f0dd7);
+            
+    
+            var marker_5824bef71e65abe1cf32f47048018358 = L.marker(
+                [43.451731604165, 5.8517066408985],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_9aa2371b76237c7e0b00688fff910673 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3504597f7355a451629cc816da242e00 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f735b44a4be48e527e191c1b45645d89 = $(`<div id="html_f735b44a4be48e527e191c1b45645d89" style="width: 100.0%; height: 100.0%;">     <b>LEI GARRUS</b><br>     Commune: SAINT-MAXIMIN-LA-SAINTE-BAUME<br>     Type: COLLEGE     </div>`)[0];
+                popup_3504597f7355a451629cc816da242e00.setContent(html_f735b44a4be48e527e191c1b45645d89);
+            
+        
+
+        marker_5824bef71e65abe1cf32f47048018358.bindPopup(popup_3504597f7355a451629cc816da242e00)
+        ;
+
+        
+    
+    
+                marker_5824bef71e65abe1cf32f47048018358.setIcon(icon_9aa2371b76237c7e0b00688fff910673);
+            
+    
+            var marker_8f9660ce9e102bbafef018b8a417642e = L.marker(
+                [43.704013032371, 7.2713763870841],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_fccd5966afd30b8e6c7accb97249cbb4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ccae6027a1d3df47a53e89f7dfc5f3b6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_afb63014b99bc8084fc40a1a2d37d63b = $(`<div id="html_afb63014b99bc8084fc40a1a2d37d63b" style="width: 100.0%; height: 100.0%;">     <b>ALBERT CALMETTE</b><br>     Commune: NICE<br>     Type: LYCEE GENERAL ET TECHNOLOGIQUE     </div>`)[0];
+                popup_ccae6027a1d3df47a53e89f7dfc5f3b6.setContent(html_afb63014b99bc8084fc40a1a2d37d63b);
+            
+        
+
+        marker_8f9660ce9e102bbafef018b8a417642e.bindPopup(popup_ccae6027a1d3df47a53e89f7dfc5f3b6)
+        ;
+
+        
+    
+    
+                marker_8f9660ce9e102bbafef018b8a417642e.setIcon(icon_fccd5966afd30b8e6c7accb97249cbb4);
+            
+    
+            var marker_0bc7c26c1caf1797ae72fb07e6754186 = L.marker(
+                [43.70619029866, 7.252289749619],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_f462250b0464504fd3d74b7635d9ec7b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_84399a48187b405be438231f2953608b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_18cf16f99bc7600a176e860125ae1e8c = $(`<div id="html_18cf16f99bc7600a176e860125ae1e8c" style="width: 100.0%; height: 100.0%;">     <b>PARC IMPERIAL</b><br>     Commune: NICE<br>     Type: COLLEGE     </div>`)[0];
+                popup_84399a48187b405be438231f2953608b.setContent(html_18cf16f99bc7600a176e860125ae1e8c);
+            
+        
+
+        marker_0bc7c26c1caf1797ae72fb07e6754186.bindPopup(popup_84399a48187b405be438231f2953608b)
+        ;
+
+        
+    
+    
+                marker_0bc7c26c1caf1797ae72fb07e6754186.setIcon(icon_f462250b0464504fd3d74b7635d9ec7b);
+            
+    
+            var marker_46f65c0d0761f2fad6c7a966ccce101a = L.marker(
+                [43.075116396267, 5.9277831243203],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_3d419473492f5124d13a055a960b7a55 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9353aa77eb90589e8b90c703471e3e73 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0d16a279f336315fc26573fcbc15565f = $(`<div id="html_0d16a279f336315fc26573fcbc15565f" style="width: 100.0%; height: 100.0%;">     <b>LOUIS CLEMENT</b><br>     Commune: SAINT-MANDRIER-SUR-MER<br>     Type: COLLEGE     </div>`)[0];
+                popup_9353aa77eb90589e8b90c703471e3e73.setContent(html_0d16a279f336315fc26573fcbc15565f);
+            
+        
+
+        marker_46f65c0d0761f2fad6c7a966ccce101a.bindPopup(popup_9353aa77eb90589e8b90c703471e3e73)
+        ;
+
+        
+    
+    
+                marker_46f65c0d0761f2fad6c7a966ccce101a.setIcon(icon_3d419473492f5124d13a055a960b7a55);
+            
+    
+            var marker_a678d15d445ead6abce4c92fdac3a6be = L.marker(
+                [43.591477290342, 6.9323705000263],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_b2a5a153afe5fc8b85d7bb23ab3a4dfd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8d1a737476a339dd0873f1c2c23799f8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e8e6f685882492b5b80748eedb289c94 = $(`<div id="html_e8e6f685882492b5b80748eedb289c94" style="width: 100.0%; height: 100.0%;">     <b>ARNAUD BELTRAME</b><br>     Commune: PEGOMAS<br>     Type: COLLEGE     </div>`)[0];
+                popup_8d1a737476a339dd0873f1c2c23799f8.setContent(html_e8e6f685882492b5b80748eedb289c94);
+            
+        
+
+        marker_a678d15d445ead6abce4c92fdac3a6be.bindPopup(popup_8d1a737476a339dd0873f1c2c23799f8)
+        ;
+
+        
+    
+    
+                marker_a678d15d445ead6abce4c92fdac3a6be.setIcon(icon_b2a5a153afe5fc8b85d7bb23ab3a4dfd);
+            
+    
+            var marker_50808b3afcf910d4ea23d16b3e760ba4 = L.marker(
+                [43.451731604165, 5.8517066408985],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_a1cde39cfdce15fe50e05a1def7c2858 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4d48861a94e4e0d9c9bbf0760eaa8a3d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bc77552f40fca1e21a80e0036d9de829 = $(`<div id="html_bc77552f40fca1e21a80e0036d9de829" style="width: 100.0%; height: 100.0%;">     <b>LEI GARRUS</b><br>     Commune: SAINT-MAXIMIN-LA-SAINTE-BAUME<br>     Type: COLLEGE     </div>`)[0];
+                popup_4d48861a94e4e0d9c9bbf0760eaa8a3d.setContent(html_bc77552f40fca1e21a80e0036d9de829);
+            
+        
+
+        marker_50808b3afcf910d4ea23d16b3e760ba4.bindPopup(popup_4d48861a94e4e0d9c9bbf0760eaa8a3d)
+        ;
+
+        
+    
+    
+                marker_50808b3afcf910d4ea23d16b3e760ba4.setIcon(icon_a1cde39cfdce15fe50e05a1def7c2858);
+            
+    
+            var marker_72d1d0c4e270b1729b9325b6e5dd2b02 = L.marker(
+                [43.126787861293, 5.931122597286],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_22cf829017381becf8dba4160669b429 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3848c5326d0a622616626397e1edf339 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ba14a3e5b3106942a94e2eeb6f5d1eed = $(`<div id="html_ba14a3e5b3106942a94e2eeb6f5d1eed" style="width: 100.0%; height: 100.0%;">     <b>MARCEL PAGNOL</b><br>     Commune: TOULON<br>     Type: COLLEGE     </div>`)[0];
+                popup_3848c5326d0a622616626397e1edf339.setContent(html_ba14a3e5b3106942a94e2eeb6f5d1eed);
+            
+        
+
+        marker_72d1d0c4e270b1729b9325b6e5dd2b02.bindPopup(popup_3848c5326d0a622616626397e1edf339)
+        ;
+
+        
+    
+    
+                marker_72d1d0c4e270b1729b9325b6e5dd2b02.setIcon(icon_22cf829017381becf8dba4160669b429);
+            
+    
+            var marker_68c015bf79b3b23c694731edfae04361 = L.marker(
+                [43.706299341071, 7.2516904187219],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_b5e2357bcbcfdc93bf4462f5942cf9a9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d640f5765ac0741e1cf91ceebc70a62c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_361023b72d2d84e59cf39ec2fa81d3e9 = $(`<div id="html_361023b72d2d84e59cf39ec2fa81d3e9" style="width: 100.0%; height: 100.0%;">     <b>PARC IMPERIAL</b><br>     Commune: NICE<br>     Type: LYCEE GENERAL ET TECHNOLOGIQUE     </div>`)[0];
+                popup_d640f5765ac0741e1cf91ceebc70a62c.setContent(html_361023b72d2d84e59cf39ec2fa81d3e9);
+            
+        
+
+        marker_68c015bf79b3b23c694731edfae04361.bindPopup(popup_d640f5765ac0741e1cf91ceebc70a62c)
+        ;
+
+        
+    
+    
+                marker_68c015bf79b3b23c694731edfae04361.setIcon(icon_b5e2357bcbcfdc93bf4462f5942cf9a9);
+            
+    
+            var marker_2b9c9259c6f5e427182cc0751f9de21a = L.marker(
+                [43.722216862094, 7.1058693845317],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_df4a260cf84b4a41ffdf58c09d633efc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0a93b95f693021da0efdc7e5e7a2911a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4b0452e95c6ab7183de84694bb3f0b67 = $(`<div id="html_4b0452e95c6ab7183de84694bb3f0b67" style="width: 100.0%; height: 100.0%;">     <b>HENRI MATISSE</b><br>     Commune: VENCE<br>     Type: LYCEE GENERAL ET TECHNOLOGIQUE     </div>`)[0];
+                popup_0a93b95f693021da0efdc7e5e7a2911a.setContent(html_4b0452e95c6ab7183de84694bb3f0b67);
+            
+        
+
+        marker_2b9c9259c6f5e427182cc0751f9de21a.bindPopup(popup_0a93b95f693021da0efdc7e5e7a2911a)
+        ;
+
+        
+    
+    
+                marker_2b9c9259c6f5e427182cc0751f9de21a.setIcon(icon_df4a260cf84b4a41ffdf58c09d633efc);
+            
+    
+            var marker_47431c3296b603f4748490925f25ef1f = L.marker(
+                [43.840965706529, 7.3521204379363],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_d4bc8e74c0d5072422db29e07f7d8b62 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a189ac6440647b1186fd6c597b44a253 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_06486b8360a59c28738457f097fc7201 = $(`<div id="html_06486b8360a59c28738457f097fc7201" style="width: 100.0%; height: 100.0%;">     <b>FRANCOIS RABELAIS</b><br>     Commune: L'ESCARENE<br>     Type: COLLEGE     </div>`)[0];
+                popup_a189ac6440647b1186fd6c597b44a253.setContent(html_06486b8360a59c28738457f097fc7201);
+            
+        
+
+        marker_47431c3296b603f4748490925f25ef1f.bindPopup(popup_a189ac6440647b1186fd6c597b44a253)
+        ;
+
+        
+    
+    
+                marker_47431c3296b603f4748490925f25ef1f.setIcon(icon_d4bc8e74c0d5072422db29e07f7d8b62);
+            
+    
+            var marker_7e823e34c704bf62793e2d4c089dcb22 = L.marker(
+                [43.451731604165, 5.8517066408985],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_2d1ebc4b48ff07ec70a729a0b0180b33 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7da75179e5b082c91ed33fc39401c5bf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_49f910ae5a4a9598d2567638bf05f5ce = $(`<div id="html_49f910ae5a4a9598d2567638bf05f5ce" style="width: 100.0%; height: 100.0%;">     <b>LEI GARRUS</b><br>     Commune: SAINT-MAXIMIN-LA-SAINTE-BAUME<br>     Type: COLLEGE     </div>`)[0];
+                popup_7da75179e5b082c91ed33fc39401c5bf.setContent(html_49f910ae5a4a9598d2567638bf05f5ce);
+            
+        
+
+        marker_7e823e34c704bf62793e2d4c089dcb22.bindPopup(popup_7da75179e5b082c91ed33fc39401c5bf)
+        ;
+
+        
+    
+    
+                marker_7e823e34c704bf62793e2d4c089dcb22.setIcon(icon_2d1ebc4b48ff07ec70a729a0b0180b33);
+            
+    
+            var marker_5cc9039239722a967bbc41d045d82f0a = L.marker(
+                [43.576314898664, 7.1216803847827],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_bb06bd965864a02f681f5edd5864caf8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_98aeed55943b99cc07b400e3c0a39824 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_960e7e2fe98d5bec8eaba5e282c141e9 = $(`<div id="html_960e7e2fe98d5bec8eaba5e282c141e9" style="width: 100.0%; height: 100.0%;">     <b>ROUSTAN</b><br>     Commune: ANTIBES<br>     Type: COLLEGE     </div>`)[0];
+                popup_98aeed55943b99cc07b400e3c0a39824.setContent(html_960e7e2fe98d5bec8eaba5e282c141e9);
+            
+        
+
+        marker_5cc9039239722a967bbc41d045d82f0a.bindPopup(popup_98aeed55943b99cc07b400e3c0a39824)
+        ;
+
+        
+    
+    
+                marker_5cc9039239722a967bbc41d045d82f0a.setIcon(icon_bb06bd965864a02f681f5edd5864caf8);
+            
+    
+            var marker_21bef638ee52785e9cc31c78cdf14a7a = L.marker(
+                [43.56132758975, 6.0101796757108],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_04605e6be80271c56f947fbf5555488d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ef2b08f8e92c389d88fb55ecea5d7841 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3a273607379bb9f8d9abcc67cf751c04 = $(`<div id="html_3a273607379bb9f8d9abcc67cf751c04" style="width: 100.0%; height: 100.0%;">     <b>JOSEPH D'ARBAUD</b><br>     Commune: BARJOLS<br>     Type: COLLEGE     </div>`)[0];
+                popup_ef2b08f8e92c389d88fb55ecea5d7841.setContent(html_3a273607379bb9f8d9abcc67cf751c04);
+            
+        
+
+        marker_21bef638ee52785e9cc31c78cdf14a7a.bindPopup(popup_ef2b08f8e92c389d88fb55ecea5d7841)
+        ;
+
+        
+    
+    
+                marker_21bef638ee52785e9cc31c78cdf14a7a.setIcon(icon_04605e6be80271c56f947fbf5555488d);
+            
+    
+            var marker_43548932380d69842990929efdd7f6a4 = L.marker(
+                [43.451731604165, 5.8517066408985],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_0c23f4aa4f09e9c680d0aa3acfe52539 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3ae0175b37eb9f7f7507af9099157228 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_10dd17ca7a147195385dd66257717f9f = $(`<div id="html_10dd17ca7a147195385dd66257717f9f" style="width: 100.0%; height: 100.0%;">     <b>LEI GARRUS</b><br>     Commune: SAINT-MAXIMIN-LA-SAINTE-BAUME<br>     Type: COLLEGE     </div>`)[0];
+                popup_3ae0175b37eb9f7f7507af9099157228.setContent(html_10dd17ca7a147195385dd66257717f9f);
+            
+        
+
+        marker_43548932380d69842990929efdd7f6a4.bindPopup(popup_3ae0175b37eb9f7f7507af9099157228)
+        ;
+
+        
+    
+    
+                marker_43548932380d69842990929efdd7f6a4.setIcon(icon_0c23f4aa4f09e9c680d0aa3acfe52539);
+            
+    
+            var marker_61dc7da0cb3318910ee7cd924c66af79 = L.marker(
+                [43.444495976146, 5.8663846158648],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_243d9269bb7617cda5c72cececd0b914 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8e625b2998521ace79d5522076376b54 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_22e58962a5ae235df72cbf90cea21dab = $(`<div id="html_22e58962a5ae235df72cbf90cea21dab" style="width: 100.0%; height: 100.0%;">     <b>HENRI MATISSE</b><br>     Commune: SAINT-MAXIMIN-LA-SAINTE-BAUME<br>     Type: COLLEGE     </div>`)[0];
+                popup_8e625b2998521ace79d5522076376b54.setContent(html_22e58962a5ae235df72cbf90cea21dab);
+            
+        
+
+        marker_61dc7da0cb3318910ee7cd924c66af79.bindPopup(popup_8e625b2998521ace79d5522076376b54)
+        ;
+
+        
+    
+    
+                marker_61dc7da0cb3318910ee7cd924c66af79.setIcon(icon_243d9269bb7617cda5c72cececd0b914);
+            
+    
+            var marker_39a560356f0cffa0cc90a94a93a8e476 = L.marker(
+                [43.576314898664, 7.1216803847827],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_8dbe70ecd124cb8918170535c7ec6eb0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0d37f28a95c7649125f2b9e569c98e72 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3847d990a21242db9007aeb79a193296 = $(`<div id="html_3847d990a21242db9007aeb79a193296" style="width: 100.0%; height: 100.0%;">     <b>ROUSTAN</b><br>     Commune: ANTIBES<br>     Type: COLLEGE     </div>`)[0];
+                popup_0d37f28a95c7649125f2b9e569c98e72.setContent(html_3847d990a21242db9007aeb79a193296);
+            
+        
+
+        marker_39a560356f0cffa0cc90a94a93a8e476.bindPopup(popup_0d37f28a95c7649125f2b9e569c98e72)
+        ;
+
+        
+    
+    
+                marker_39a560356f0cffa0cc90a94a93a8e476.setIcon(icon_8dbe70ecd124cb8918170535c7ec6eb0);
+            
+    
+            var marker_03faaab2ca299b053edd8936d0e218b3 = L.marker(
+                [43.451731604165, 5.8517066408985],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_8606800c42beed2c52aa9725227b4e08 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bfcda929df1c99373d7be31babdbbb73 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4b5aad692ccbb3e297a0af6dd92b209a = $(`<div id="html_4b5aad692ccbb3e297a0af6dd92b209a" style="width: 100.0%; height: 100.0%;">     <b>LEI GARRUS</b><br>     Commune: SAINT-MAXIMIN-LA-SAINTE-BAUME<br>     Type: COLLEGE     </div>`)[0];
+                popup_bfcda929df1c99373d7be31babdbbb73.setContent(html_4b5aad692ccbb3e297a0af6dd92b209a);
+            
+        
+
+        marker_03faaab2ca299b053edd8936d0e218b3.bindPopup(popup_bfcda929df1c99373d7be31babdbbb73)
+        ;
+
+        
+    
+    
+                marker_03faaab2ca299b053edd8936d0e218b3.setIcon(icon_8606800c42beed2c52aa9725227b4e08);
+            
+    
+            var marker_d1e670acdcee9adff479f0d2d71ee671 = L.marker(
+                [43.075116396267, 5.9277831243203],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_846a0bb47f2b9201bce4e024807cfb84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_86883ac0dc325ce856647b6ba906b0a9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7048d70a3524f297edcef3f819f139eb = $(`<div id="html_7048d70a3524f297edcef3f819f139eb" style="width: 100.0%; height: 100.0%;">     <b>LOUIS CLEMENT</b><br>     Commune: SAINT-MANDRIER-SUR-MER<br>     Type: COLLEGE     </div>`)[0];
+                popup_86883ac0dc325ce856647b6ba906b0a9.setContent(html_7048d70a3524f297edcef3f819f139eb);
+            
+        
+
+        marker_d1e670acdcee9adff479f0d2d71ee671.bindPopup(popup_86883ac0dc325ce856647b6ba906b0a9)
+        ;
+
+        
+    
+    
+                marker_d1e670acdcee9adff479f0d2d71ee671.setIcon(icon_846a0bb47f2b9201bce4e024807cfb84);
+            
+    
+            var marker_9e69e8b3237d54d859c2817b15faac93 = L.marker(
+                [43.1774967552, 5.773094725108],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_0055749f2fca256ed86014d3b660e771 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8825d62460fa14ee04a0e0ead2ecc9c4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_30851f0d0b2da04bec79ceee294a2309 = $(`<div id="html_30851f0d0b2da04bec79ceee294a2309" style="width: 100.0%; height: 100.0%;">     <b>LE VIGNERET</b><br>     Commune: LE CASTELLET<br>     Type: COLLEGE     </div>`)[0];
+                popup_8825d62460fa14ee04a0e0ead2ecc9c4.setContent(html_30851f0d0b2da04bec79ceee294a2309);
+            
+        
+
+        marker_9e69e8b3237d54d859c2817b15faac93.bindPopup(popup_8825d62460fa14ee04a0e0ead2ecc9c4)
+        ;
+
+        
+    
+    
+                marker_9e69e8b3237d54d859c2817b15faac93.setIcon(icon_0055749f2fca256ed86014d3b660e771);
+            
+    
+            var marker_2ee3f1d01b710d6ab7a8c898000ca35b = L.marker(
+                [43.075116396267, 5.9277831243203],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_674c08d6e95520972bcd01101d58deb2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_87ae87ad042800fd7fab004dc0e57dd9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f8c6d02f3bb6d5d98ccf2d72031f36c2 = $(`<div id="html_f8c6d02f3bb6d5d98ccf2d72031f36c2" style="width: 100.0%; height: 100.0%;">     <b>LOUIS CLEMENT</b><br>     Commune: SAINT-MANDRIER-SUR-MER<br>     Type: COLLEGE     </div>`)[0];
+                popup_87ae87ad042800fd7fab004dc0e57dd9.setContent(html_f8c6d02f3bb6d5d98ccf2d72031f36c2);
+            
+        
+
+        marker_2ee3f1d01b710d6ab7a8c898000ca35b.bindPopup(popup_87ae87ad042800fd7fab004dc0e57dd9)
+        ;
+
+        
+    
+    
+                marker_2ee3f1d01b710d6ab7a8c898000ca35b.setIcon(icon_674c08d6e95520972bcd01101d58deb2);
+            
+    
+            var marker_2ffdded9cb52fef9a0a2878e7133c191 = L.marker(
+                [43.772594670589, 7.493949623426],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_4460026e2bc58e60fe83196c925ae233 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_340e4e3727f7f9ba3eb0cceae4b334d3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1c55fb9caccbe39201d67f69691884cc = $(`<div id="html_1c55fb9caccbe39201d67f69691884cc" style="width: 100.0%; height: 100.0%;">     <b>GUILLAUME VENTO</b><br>     Commune: MENTON<br>     Type: COLLEGE     </div>`)[0];
+                popup_340e4e3727f7f9ba3eb0cceae4b334d3.setContent(html_1c55fb9caccbe39201d67f69691884cc);
+            
+        
+
+        marker_2ffdded9cb52fef9a0a2878e7133c191.bindPopup(popup_340e4e3727f7f9ba3eb0cceae4b334d3)
+        ;
+
+        
+    
+    
+                marker_2ffdded9cb52fef9a0a2878e7133c191.setIcon(icon_4460026e2bc58e60fe83196c925ae233);
+            
+    
+            var marker_415472bc9b0aee06170b76175da9b292 = L.marker(
+                [43.451731604165, 5.8517066408985],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_a2fee2a8f3f8de9b304c7581021a17ff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fd3ac36fb8e852b04752f45a71b5bed7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ea0128cbfeb17640bd286c9087b783eb = $(`<div id="html_ea0128cbfeb17640bd286c9087b783eb" style="width: 100.0%; height: 100.0%;">     <b>LEI GARRUS</b><br>     Commune: SAINT-MAXIMIN-LA-SAINTE-BAUME<br>     Type: COLLEGE     </div>`)[0];
+                popup_fd3ac36fb8e852b04752f45a71b5bed7.setContent(html_ea0128cbfeb17640bd286c9087b783eb);
+            
+        
+
+        marker_415472bc9b0aee06170b76175da9b292.bindPopup(popup_fd3ac36fb8e852b04752f45a71b5bed7)
+        ;
+
+        
+    
+    
+                marker_415472bc9b0aee06170b76175da9b292.setIcon(icon_a2fee2a8f3f8de9b304c7581021a17ff);
+            
+    
+            var marker_1327d18aa41ac76af7f8ec931332a62d = L.marker(
+                [43.662934246876, 7.037640566821],
+                {
+}
+            ).addTo(map_8dbfeb9b616787e8b766c5c797c7083b);
+        
+    
+            var icon_3fdd3a745be38c34fb8397d40518e3af = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d7b7307422d1c0393d6444357bc71c18 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_126f39660b69f807f93b8a1d748ab5e9 = $(`<div id="html_126f39660b69f807f93b8a1d748ab5e9" style="width: 100.0%; height: 100.0%;">     <b>CESAR</b><br>     Commune: ROQUEFORT-LES-PINS<br>     Type: COLLEGE     </div>`)[0];
+                popup_d7b7307422d1c0393d6444357bc71c18.setContent(html_126f39660b69f807f93b8a1d748ab5e9);
+            
+        
+
+        marker_1327d18aa41ac76af7f8ec931332a62d.bindPopup(popup_d7b7307422d1c0393d6444357bc71c18)
+        ;
+
+        
+    
+    
+                marker_1327d18aa41ac76af7f8ec931332a62d.setIcon(icon_3fdd3a745be38c34fb8397d40518e3af);
+            
+</script>
+</html>
